@@ -11,8 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
             ],
             footerLinks: [],
             suiteLinks: [
-                { name: 'orange-funding-explorer', url: 'https://bitcoindatalabs.github.io/orange-funding-explorer/', icon: 'fas fa-search-dollar' },
-                { name: 'orange-ecosystem-map', url: 'https://bitcoindatalabs.github.io/orange-ecosystem-map/', icon: 'fas fa-project-diagram' }
+                { name: 'orange-funding-explorer', url: 'https://bitcoindatalabs.org/orange-funding-explorer/', icon: 'fas fa-search-dollar' },
+                { name: 'orange-ecosystem-map', url: 'https://bitcoindatalabs.org/orange-ecosystem-map/', icon: 'fas fa-project-diagram' }
             ]
         });
     }
